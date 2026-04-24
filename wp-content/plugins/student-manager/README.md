@@ -128,17 +128,15 @@ wp-content/plugins/
 
 ## 📸 Demo kết quả
 
-### Ảnh 1: Ảnh cấu trúc plugin
-![Cấu trúc plugin](images/1.png)
-### Ảnh 2: Ảnh plugin đã Activate
+### Ảnh 1: Ảnh plugin đã Activate
 ![Plugin Active](images/2.png)
-### Ảnh 3: Ảnh menu Sinh viên
+### Ảnh 2: Ảnh menu Sinh viên
 ![Menu Sinh viên](images/3.png)
-### Ảnh 4: Ảnh form nhập dữ liệu
+### Ảnh 3: Ảnh form nhập dữ liệu
 ![Form nhập](images/4.png)
-### Ảnh 5: Ảnh dữ liệu đã lưu
+### Ảnh 4: Ảnh dữ liệu đã lưu
 ![Dữ liệu](images/5.png)
-### Ảnh 6: Ảnh giao diện ngoài web
+### Ảnh 5: Ảnh giao diện ngoài web
 ![Frontend](images/6.png)
 
 ---
