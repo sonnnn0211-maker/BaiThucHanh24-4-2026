@@ -1,0 +1,6 @@
+2026-04-13T12:26:05+00:00 INFO Payment gateway enabled: "Quét Mã ACB"
+2026-04-13T12:26:07+00:00 INFO Payment gateway enabled: "Quét Mã MBBank"
+2026-04-13T12:26:12+00:00 INFO Payment gateway enabled: "Quét Mã Techcombank"
+2026-04-13T12:31:52+00:00 INFO Payment gateway enabled: "Quét Mã VNPay"
+2026-04-13T12:44:51+00:00 INFO Payment gateway enabled: "Chuyển khoản ngân hàng trực tiếp"
+2026-04-13T12:46:03+00:00 INFO Payment gateway enabled: "Thanh toán khi nhận hàng"

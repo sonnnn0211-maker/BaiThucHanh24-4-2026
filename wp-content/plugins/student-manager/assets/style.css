@@ -1,0 +1,59 @@
+/* Container */
+.sm-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+/* Title */
+.sm-title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Table */
+.sm-table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Header */
+.sm-table th {
+    background: linear-gradient(135deg, #0073aa, #00a0d2);
+    color: white;
+    padding: 12px;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+/* Row */
+.sm-table td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+/* Zebra */
+.sm-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Hover */
+.sm-table tr:hover {
+    background-color: #e6f7ff;
+    transition: 0.3s;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .sm-table th, .sm-table td {
+        font-size: 12px;
+        padding: 6px;
+    }
+}
